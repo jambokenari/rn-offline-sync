@@ -1,0 +1,12 @@
+{
+  "name": "rn-offline-sync",
+  "version": "0.1.0",
+  "description": "React Native offline-first data sync library with conflict resolution",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest"
+  },
+  "license": "MIT",
+  "author": "marcodamian"
+}
